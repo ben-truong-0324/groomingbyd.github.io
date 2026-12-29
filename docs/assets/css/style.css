@@ -1,27 +1,20 @@
 /* ---------- VARIABLES & RESET ---------- */
 :root {
-    /* --font-color-1: #2A9D8F; */
-    --font-color-1: #3C8D0D; 
-    --black: #3a3b3c;
+    --font-color-1: #9E7B16;         /* Readable antique gold for text/accents */
+    --header-color-1: #D4AF37;       /* Champagne gold */
+    --header-color-2: #0F172A;       /* Midnight navy */
     --gray-bg: #f9f9f9; 
-    --soft-pink: #FFF0F5;
-    --white: #FFFFFF;
     
     /* Supporting Tones */
-    --soft-pink: #FFF0F5; 
-    --dark-grey: #1a1a1a;
-    --background-color-1: #fff9fc;
 
-    --poster-purple: #c5b1ef;
-    --soft-pink: #fef1f8; 
+    --soft-pink: #F5EFE6;            /* Soft champagne */
+    --poster-purple: #CBD5E1;        /* Sparkling silver-slate */
 
-    --header-color-1: #C30F16;
-    --header-color-2: #1D3557;
-    --background-color-1: #F1FAEE;
-    --background-color-2: #89cff0;
+    --background-color-1: #FAF8F5;   /* Warm champagne ivory */
+    --background-color-2: #E2E8F0;   /* Cool silver mist */
+    --archived-light-pink: #0F172A;  /* Body background (Midnight navy) */
 
     
-    --archived-light-pink: #1D3557; /* Body background */
     --black: #111111;
     --white: #FFFFFF;
 
