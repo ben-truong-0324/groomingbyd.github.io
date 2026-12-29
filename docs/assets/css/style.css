@@ -12,6 +12,7 @@
 
     --background-color-1: #FAF8F5;   /* Warm champagne ivory */
     --background-color-2: #E2E8F0;   /* Cool silver mist */
+    --background-body-color-1: #D4AF37;       /* Champagne gold */
     --archived-light-pink: #0F172A;  /* Body background (Midnight navy) */
 
     
@@ -47,7 +48,7 @@ body {
     color: var(--black);
     line-height: 1.6;
     overflow-x: hidden; /* Prevents side scroll during modal open */
-    background-color: var(--background-color-2);
+    background-color: var(--background-body-color-1);
     /* Creates a subtle, soft-gray repeating paw print pattern using inline SVG */
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='https://www.w3.org/2000/svg' viewBox='0 0 100 100' width='60' height='60' opacity='0.05'><path fill='%233a3b3c' d='M30,35 c4,0,7-4,7-8 s-3-8-7-8 s-7,4-7,8 S26,35,30,35 z M70,35 c4,0,7-4,7-8 s-3-8-7-8 s-7,4-7,8 S66,35,70,35 z M42,22 c3,0,6-3,6-7 s-3-7-6-7 s-6,3-6,7 S39,22,42,22 z M58,22 c3,0,6-3,6-7 s-3-7-6-7 s-6,3-6,7 S55,22,58,22 z M50,40 c-10,0-18,6-18,14 c0,7,5,13,12,14 c2,2,1,5,0,7 c-1,2,0,3,2,3 c4,0,9-5,11-7 c1,0,2,0,3,0 c10,0,18-6,18-14 C68,46,60,40,50,40 z'/></svg>");
     background-repeat: repeat
