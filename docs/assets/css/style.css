@@ -37,6 +37,8 @@ h1, h2, h3, .logo-Deanna, .logo-pets, .philosophy blockquote {
     text-transform: none; */
 } 
 
+.font-color-1 { color: var(--font-color-1); }
+
 .logo-Deanna, .logo-pets {
     /* font-family: var(--accent-font);
     text-transform: none;  */
